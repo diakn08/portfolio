@@ -1,0 +1,20 @@
+{
+    "name": "Diana Kadyrova - Portfolio",
+    "short_name": "Diana Portfolio",
+    "description": "Full Stack Developer Portfolio",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#111111",
+    "theme_color": "#a3c4f3",
+    "icons": [{
+            "src": "favicon-32x32.png",
+            "sizes": "32x32",
+            "type": "image/png"
+        },
+        {
+            "src": "favicon-16x16.png",
+            "sizes": "16x16",
+            "type": "image/png"
+        }
+    ]
+}
